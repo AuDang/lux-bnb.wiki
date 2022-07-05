@@ -1,0 +1,24 @@
+## 1. New account creation, login, log out, demo
+* A user can signup to create a new account 
+* a registered user can log in to their account
+* A logged-in user can log out of their account
+* Users can use a demo login to try the site
+
+## 2. Spots
+* All users can view spot listings 
+* Users must be logged in to create, edit, or delete a spot
+
+## 3. Reviews
+* Logged-in users:
+ * can create a new review on a spot 
+ * can edit their reviews
+ * can delete their reviews
+ * can't add a review on their own spot
+* Logged-out users:
+ * can read reviews on spots
+
+## 4. Bookings
+
+## 5. Bonus Features:
+* Search Bar
+* Integrated Maps
