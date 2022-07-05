@@ -5,7 +5,7 @@
 * Users can use a demo login to try the site
 
 ## 2. Spots
-*** All users can view spot listings 
+* All users can view spot listings 
 * Users must be logged in to create, edit, or delete a spot
 
 ## 3. Reviews
