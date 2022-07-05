@@ -18,6 +18,11 @@
   - can read reviews on spots
 
 ## 4. Bookings
+* Logged-in users:
+  - can create a spot to book
+  - can view their bookings
+  - can edit their bookings
+  - can remove their bookings 
 
 ## 5. Bonus Features:
 * Search Bar
