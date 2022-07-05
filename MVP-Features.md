@@ -6,7 +6,11 @@
 
 ## 2. Spots
 * All users can view spot listings 
-* Users must be logged in to create, edit, or delete a spot
+* Logged-in users:
+  - can create a spot to book
+  - can view their spots
+  - can edit their spots 
+  - can delete their spots 
 
 ## 3. Reviews
 * Logged-in users:
