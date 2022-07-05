@@ -10,12 +10,12 @@
 
 ## 3. Reviews
 * Logged-in users:
- * can create a new review on a spot 
- * can edit their reviews
- * can delete their reviews
- * can't add a review on their own spot
+ ** can create a new review on a spot 
+ ** can edit their reviews
+ ** can delete their reviews
+ ** can't add a review on their own spot
 * Logged-out users:
- * can read reviews on spots
+ ** can read reviews on spots
 
 ## 4. Bookings
 
