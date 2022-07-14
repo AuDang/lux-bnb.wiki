@@ -1,5 +1,5 @@
 Welcome to the Airbnb clone wiki!
-Chatter is a full-stack web application clone of <a href="https://www.airbnb.com//">airbnb.com</a>. Luxbnb is an online marketplace for luxury lodging(primarily for vacation rental)
+Luxbnb is a full-stack web application clone of <a href="https://www.airbnb.com//">airbnb.com</a>. Luxbnb is an online marketplace for luxury lodging(primarily for vacation rental)
 
 ### [Database](https://github.com/AuDang/lux-bnb/wiki/DB-Diagram)
 Schema diagram for the Luxbnb database
